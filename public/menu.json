@@ -1,0 +1,379 @@
+[
+  {
+    "_id": "1",
+    "image": "https://i.ibb.co/8nBY9NqD/istockphoto-185275579-1024x1024.jpg",
+    "name": "Carrot",
+    "price": 25,
+    "details": "Orange root vegetable rich in Vitamin A.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "2",
+    "image": "https://i.ibb.co/h1KJnkqB/istockphoto-1045761832-1024x1024.jpg",
+    "name": "Cucumber",
+    "price": 40,
+    "details": "Cool and crunchy, ideal for salads.",
+    "category": "popular"
+  },
+  {
+    "_id": "3",
+    "image": "https://i.ibb.co/yF03rWh1/istockphoto-1524823226-1024x1024.jpg",
+    "name": "vegetable",
+    "price": 30,
+    "details": "Spicy peppers used for flavoring.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "4",
+    "image": "https://i.ibb.co/VYd4Cq9W/istockphoto-1132371208-1024x1024.jpg",
+    "name": "Tomato",
+    "price": 35,
+    "details": "Juicy red vegetable, technically a fruit.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "5",
+    "image": "https://i.ibb.co/q3ydp01J/istockphoto-1421159789-1024x1024.jpg",
+    "name": "Green Bean",
+    "price": 20,
+    "details": "Long and tender pods, full of nutrients.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "6",
+    "image": "https://i.ibb.co/wZRgwDw7/istockphoto-157330429-1024x1024.jpg",
+    "name": "Spinach",
+    "price": 50,
+    "details": "Leafy green vegetable, rich in iron.",
+    "category": "popular"
+  },
+  {
+    "_id": "7",
+    "image": "https://i.ibb.co/ZzDH5JkN/istockphoto-1162302506-1024x1024.jpg",
+    "name": "Radish",
+    "price": 18,
+    "details": "Crisp white root vegetable with a peppery flavor.",
+    "category": "popular"
+  },
+  {
+    "_id": "8",
+    "image": "https://i.ibb.co/jZvHNt2X/istockphoto-90634594-1024x1024.jpg",
+    "name": "Cauliflower",
+    "price": 60,
+    "details": "Compact white flower used in various dishes.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "9",
+    "image": "https://i.ibb.co/B59nfgTR/istockphoto-153593665-1024x1024.jpg",
+    "name": "Cabbage",
+    "price": 55,
+    "details": "Leafy round vegetable, ideal for curries and salads.",
+    "category": "popular"
+  },
+  {
+    "_id": "10",
+    "image": "https://i.ibb.co/b88Nxkn/istockphoto-1328668312-1024x1024.jpg",
+    "name": "Eggplant",
+    "price": 22,
+    "details": "Glossy purple vegetable, soft when cooked.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "11",
+    "image": "https://i.ibb.co/7tFzKPfq/istockphoto-925164588-1024x1024.jpg",
+    "name": "Okra",
+    "price": 45,
+    "details": "Green pods often used in stews.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "12",
+    "image": "https://i.ibb.co/VWTM05FD/istockphoto-1061097354-1024x1024.jpg",
+    "name": "Corn",
+    "price": 33,
+    "details": "Yellow kernels, sweet and juicy.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "13",
+    "image": "https://i.ibb.co/r2TYpL7H/istockphoto-804216176-1024x1024.jpg",
+    "name": "Bitter Gourd",
+    "price": 28,
+    "details": "Bitter-tasting gourd, medicinal benefits.",
+    "category": "offer"
+  },
+  {
+    "_id": "14",
+    "image": "https://i.ibb.co/670G0D2C/istockphoto-1181414512-1024x1024.jpg",
+    "name": "Pumpkin",
+    "price": 48,
+    "details": "Sweet, soft orange vegetable used in curries and soups.",
+    "category": "vegetable"
+  },
+  {
+    "_id": "15",
+    "image": "https://i.ibb.co/27KShNRh/istockphoto-1226286409-1024x1024.jpg",
+    "name": "Spring Onion",
+    "price": 26,
+    "details": "Mild onion flavor, used in garnishing.",
+    "category": "vegetable"
+  },
+   {
+    "_id": "661e1c9f1a1f1a1f1a1f1001",
+    "image": "https://i.ibb.co/8Djt6kb8/istockphoto-670941496-1024x1024.jpg",
+    "name": "Apple",
+    "price": 120,
+    "details": "Fresh red apples full of fiber and vitamins.",
+    "category": "fruit"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1002",
+    "image": "https://i.ibb.co/qMpRC9Zj/istockphoto-1494763483-1024x1024.jpg",
+    "name": "Banana",
+    "price": 60,
+    "details": "Sweet bananas rich in potassium and energy.",
+    "category": "fruit"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1003",
+    "image": "https://i.ibb.co/9Hj6pr5D/istockphoto-482078328-1024x1024.jpg",
+    "name": "Orange",
+    "price": 90,
+    "details": "Juicy oranges loaded with vitamin C.",
+    "category": "fruit"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1004",
+    "image": "https://i.ibb.co/WpjzjWT5/istockphoto-463651383-1024x1024.jpg",
+    "name": "Mango",
+    "price": 150,
+    "details": "Ripe mangoes known as the king of fruits.",
+    "category": "fruit"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1005",
+    "image": "https://i.ibb.co/60BpKcmZ/istockphoto-183217648-1024x1024.jpg",
+    "name": "Grapes",
+    "price": 130,
+    "details": "Seedless grapes, sweet and perfect for snacks.",
+    "category": "fruit"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1006",
+    "image": "https://i.ibb.co/cqbfwv3/istockphoto-1217479737-1024x1024.jpg",
+    "name": "Pineapple",
+    "price": 100,
+    "details": "Tropical fruit rich in antioxidants and vitamin C.",
+    "category": "offer"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1007",
+    "image": "https://i.ibb.co/pvYwFrjw/istockphoto-1163930184-1024x1024.jpg",
+    "name": "Papaya",
+    "price": 80,
+    "details": "Soft and sweet papaya aiding digestion.",
+    "category": "fruit"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1008",
+    "image": "https://i.ibb.co/7xSqrRWL/istockphoto-1475267244-1024x1024.jpg",
+    "name": "Watermelon",
+    "price": 70,
+    "details": "Hydrating watermelon perfect for summer.",
+    "category": "fruit"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1009",
+    "image": "https://i.ibb.co/twHSvT78/istockphoto-477834644-1024x1024.jpg",
+    "name": "Strawberry",
+    "price": 160,
+    "details": "Bright red strawberries, sweet and full of flavor.",
+    "category": "fruit"
+  },
+  {
+    "_id": "661e1c9f1a1f1a1f1a1f1010",
+    "image": "https://i.ibb.co/tMHbQSKN/istockphoto-537403487-1024x1024.jpg",
+    "name": "Kiwi",
+    "price": 140,
+    "details": "Tart and sweet kiwi packed with vitamin E.",
+    "category": "fruit"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2001",
+    "image": "https://i.ibb.co/xK3J4TQF/istockphoto-1499915568-1024x1024.jpg",
+    "name": "Rohu Fish",
+    "price": 280,
+    "details": "Freshwater Rohu rich in protein and omega-3.",
+    "category": "fish"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2002",
+    "image": "https://i.ibb.co/FbyzX2cQ/istockphoto-1008815434-1024x1024.jpg",
+    "name": "Katla Fish",
+    "price": 300,
+    "details": "Popular Bengali fish with firm texture and rich flavor.",
+    "category": "fish"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2003",
+    "image": "https://i.ibb.co/sdwX1524/istockphoto-1431377323-1024x1024.jpg",
+    "name": "Hilsha (Ilish)",
+    "price": 900,
+    "details": "National fish of Bangladesh, very flavorful and oily.",
+    "category": "fish"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2004",
+    "image": "https://i.ibb.co/9krC52zx/istockphoto-157648993-1024x1024.jpg",
+    "name": "Tilapia Fish",
+    "price": 180,
+    "details": "Affordable and easy-to-cook freshwater fish.",
+    "category": "fish"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2005",
+    "image": "https://i.ibb.co/HTGQxgP2/istockphoto-1836738636-1024x1024.jpg",
+    "name": "Pangas Fish",
+    "price": 150,
+    "details": "Soft white meat fish, great for curry and fry.",
+    "category": "fish"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2006",
+    "image": "https://i.ibb.co/Pvz6HNsw/istockphoto-178105909-1024x1024.jpg",
+    "name": "Rui Fish",
+    "price": 260,
+    "details": "Commonly used in Bengali dishes, firm and tasty.",
+    "category": "fish"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2007",
+    "image": "https://i.ibb.co/wh7RmDwP/istockphoto-2152593434-1024x1024.jpg",
+    "name": "Shing Fish",
+    "price": 320,
+    "details": "Small catfish known for medicinal value and taste.",
+    "category": "fish"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2008",
+    "image": "https://i.ibb.co/VWHhQRHf/istockphoto-1414039789-1024x1024.jpg",
+    "name": "Magur Fish",
+    "price": 350,
+    "details": "Highly nutritious freshwater fish good for health recovery.",
+    "category": "fish"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2009",
+    "image": "https://i.ibb.co/Xxp0zKyf/istockphoto-2156738236-1024x1024.jpg",
+    "name": "Koi Fish",
+    "price": 270,
+    "details": "Live fish known for delicious gravy recipes.",
+    "category": "offer"
+  },
+  {
+    "_id": "662a1a9f2a1f1a1f1a1f2010",
+    "image": "https://i.ibb.co/4wM290K3/istockphoto-1581158217-1024x1024.jpg",
+    "name": "Bata Fish",
+    "price": 220,
+    "details": "Small, soft and flavorful river fish.",
+    "category": "fish"
+  },
+  {
+    "_id": "663b2c1f3a1f1a1f1a1f3001",
+    "image": "https://i.ibb.co/CKc4cqHm/istockphoto-174479270-1024x1024.jpg",
+    "name": "Beef",
+    "price": 700,
+    "details": "Fresh beef cut from grass-fed cows. Rich in protein and iron.",
+    "category": "meat"
+  },
+  {
+    "_id": "663b2c1f3a1f1a1f1a1f3002",
+    "image": "https://i.ibb.co/39zkX2p0/istockphoto-538918713-1024x1024.jpg",
+    "name": "Mutton",
+    "price": 950,
+    "details": "Tender goat meat, perfect for curry and biryani.",
+    "category": "meat"
+  },
+  {
+    "_id": "663b2c1f3a1f1a1f1a1f3003",
+    "image": "https://i.ibb.co/W49GLhvJ/istockphoto-1217649450-1024x1024.jpg",
+    "name": "Chicken",
+    "price": 220,
+    "details": "Farm-raised broiler chicken. Ideal for grill, fry, or curry.",
+    "category": "meat"
+  },
+  {
+    "_id": "663b2c1f3a1f1a1f1a1f3004",
+    "image": "https://i.ibb.co/qLbGFZkM/istockphoto-463681857-1024x1024.jpg",
+    "name": "Duck Meat",
+    "price": 400,
+    "details": "Local duck meat, full of flavor and nutrition.",
+    "category": "meat"
+  },
+  {
+    "_id": "663b2c1f3a1f1a1f1a1f3005",
+    "image": "https://i.ibb.co/bgNGF531/istockphoto-466946783-1024x1024.jpg",
+    "name": "Quail Meat",
+    "price": 180,
+    "details": "Small and nutritious meat, high in vitamins and minerals.",
+    "category": "meat"
+  },
+  {
+    "_id": "663b2c1f3a1f1a1f1a1f3006",
+    "image": "https://i.ibb.co/JW8BMVPZ/istockphoto-1343098258-1024x1024.jpg",
+    "name": "Turkey Meat",
+    "price": 600,
+    "details": "Lean and healthy meat, great for roasting or grilling.",
+    "category": "meat"
+  },
+  {
+    "_id": "665d4e3f5a1f1a1f1a1f5001",
+    "image": "https://i.ibb.co/fGz459kp/istockphoto-965503302-1024x1024.jpg",
+    "name": "Turmeric Powder",
+    "price": 100,
+    "details": "Bright yellow spice known for its anti-inflammatory properties.",
+    "category": "spice"
+  },
+  {
+    "_id": "665d4e3f5a1f1a1f1a1f5002",
+    "image": "https://i.ibb.co/W4fq8YmS/istockphoto-585162374-1024x1024.jpg",
+    "name": "Cumin Seeds",
+    "price": 130,
+    "details": "Strong aromatic spice often used in curries and stews.",
+    "category": "spice"
+  },
+  {
+    "_id": "665d4e3f5a1f1a1f1a1f5003",
+    "image": "https://i.ibb.co/8Dv4XcL8/istockphoto-508457072-1024x1024.jpg",
+    "name": "Coriander Powder",
+    "price": 110,
+    "details": "Ground spice made from dried coriander seeds with a citrusy flavor.",
+    "category": "spice"
+  },
+  {
+    "_id": "665d4e3f5a1f1a1f1a1f5004",
+    "image": "https://i.ibb.co/FFfyB51/istockphoto-865160802-1024x1024.jpg",
+    "name": "Red Chili Powder",
+    "price": 90,
+    "details": "Adds heat and color to a wide range of dishes.",
+    "category": "offer"
+  },
+  {
+    "_id": "665d4e3f5a1f1a1f1a1f5005",
+    "image": "https://i.ibb.co/YBb3C8kW/istockphoto-518709136-1024x1024.jpg",
+    "name": "Cardamom",
+    "price": 800,
+    "details": "Highly aromatic spice used in sweets, teas, and biryanis.",
+    "category": "spice"
+  },
+  {
+    "_id": "665d4e3f5a1f1a1f1a1f5006",
+    "image": "https://i.ibb.co/DP9XcYs5/istockphoto-1405914844-1024x1024.jpg",
+    "name": "Clove",
+    "price": 700,
+    "details": "Intensely flavorful spice used for cooking and medicinal purposes.",
+    "category": "spice"
+  }
+
+]
